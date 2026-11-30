@@ -6,6 +6,7 @@ Mục tiêu: sau 16 tuần, tự thiết kế được lớp ngữ nghĩa cho m�
 
 ## Cách dùng repo
 
+- Claude dạy lý thuyết, Codex cùng Linh thực hành và kiểm chứng. Xem [vai trò và cách bàn giao](AGENTS.md).
 - Thảo luận và giảng bài diễn ra ngoài repo. Repo giữ lại kết quả: ghi chú từng bài, bài thực hành và các sản phẩm mô hình.
 - Mỗi bài học là một file trong `lessons/`, theo cấu trúc cố định: từ mới, vị trí, kiến thức nền, áp vào ngân hàng, áp dụng và trade-off, kiểm tra.
 - Thực hành gom cuối mỗi học phần, nằm trong `practice/`, làm trên đồ án xuyên suốt là một mart cho vay giả lập.

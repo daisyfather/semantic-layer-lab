@@ -1,6 +1,6 @@
 # Tiến độ
 
-Cập nhật: 2026-12-01
+Cập nhật: 2026-12-03
 
 Quy ước: chỉ đánh dấu `[x]` khi Linh xác nhận đã đạt tiêu chí của bài. "Đã học lý thuyết" nghĩa là đã qua phần giảng, chưa xác nhận.
 
@@ -17,7 +17,7 @@ Quy ước: chỉ đánh dấu `[x]` khi Linh xác nhận đã đạt tiêu chí
 
 - [ ] 1.1 Term và khái niệm (đã học lý thuyết)
 - [ ] 1.2 Viết định nghĩa (đã học lý thuyết)
-- [ ] 1.3 Quan hệ giữa term (đã học phần ý, chưa học SKOS)
+- [ ] 1.3 Quan hệ giữa term (đã học lý thuyết, gồm phần SKOS): [ghi chú SKOS](../lessons/hp1-glossary/1.3-quan-he-skos.md). Đang chờ: Linh trả lời câu kiểm tra.
 - [ ] 1.4 Phiên bản (đã học lý thuyết)
 - [ ] 1.5 Bounded context (đã học lý thuyết)
 - [ ] Thực hành Học phần 1: glossary 20 đến 30 term
